@@ -48,7 +48,7 @@ wheels = [
 
 [[package]]
 name = "arelle-release"
-version = "2.47.5"
+version = "2.49.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "bottle" },
@@ -67,9 +67,9 @@ dependencies = [
     { name = "truststore" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ee/8e/98434be4f1c30465d428554689bd88ee1a4e13fcacd6c666e2c8b4fcb7f5/arelle_release-2.47.5.tar.gz", hash = "sha256:5a5881afc37baab521e2fd92102db226b419974df5428abca43ea0a0379f8611", size = 5786976, upload-time = "2026-11-12T20:40:15.79Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/dd/40/9a2dce1999dcef53f103ce0a0fe6f11f98380abe329943e9394bd5fca167/arelle_release-2.49.0.tar.gz", hash = "sha256:65f2f03ce7a7359decd9db8438ff98139c4c057f81c3853ec8ced85fc4514aab", size = 5887105, upload-time = "2026-12-17T22:03:32.657Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/02/32/823a9e2a1f8b1b48f773e141da7a6dd2d27351c48ad1ea10687da82aec6e/arelle_release-2.47.5-py3-none-any.whl", hash = "sha256:a878610b4804d6fa2eb26b97f0ed8fabbd67e38b68257d8e9bfa5f45d4f26bbe", size = 6223893, upload-time = "2026-11-12T20:40:13.336Z" },
+    { url = "https://files.pythonhosted.org/packages/37/50/94cf72ea8d79bf8551b6e0642adb9aac42ebfcf1d845004e9c4b6de8cf53/arelle_release-2.49.0-py3-none-any.whl", hash = "sha256:85f0e309e9d47b97047fd43a0d90acb1e249913437964a7564d3d626616973e2", size = 6233797, upload-time = "2026-12-17T22:03:30.351Z" },
 ]
 
 [[package]]
